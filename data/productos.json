@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "titulo": "Naruto Vol. 1",
+    "autor": "Masashi Kishimoto",
+    "precio": 4500,
+    "stock": 10
+  },
+  {
+    "id": 2,
+    "titulo": "One Piece Vol. 1",
+    "autor": "Eiichiro Oda",
+    "precio": 5000,
+    "stock": 8
+  },
+  {
+    "id": 3,
+    "titulo": "Attack on Titan Vol. 1",
+    "autor": "Hajime Isayama",
+    "precio": 4800,
+    "stock": 6
+  },
+  {
+    "id": 4,
+    "titulo": "Death Note Vol. 1",
+    "autor": "Tsugumi Ohba",
+    "precio": 5200,
+    "stock": 5
+  }
+]
