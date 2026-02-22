@@ -22,7 +22,7 @@ let carrito = JSON.parse(localStorage.getItem("carrito")) ?? [];
 // Fetch asincrónico con try-catch
 async function cargarProductos() {
   try {
-    const response = await fetch("../data/productos.json");
+    const response = await fetch("data/productos.json");
     const data = await response.json();
 
     productos = data.map(p =>
@@ -156,14 +156,10 @@ function vaciarCarrito() {
   }).showToast();
 }
 
-// ==========================
-// EVENTOS
-// ==========================
+
 
 botonCarrito.addEventListener("click", mostrarCarrito);
 
-// ==========================
-// INICIO
-// ==========================
+
 
 cargarProductos();
