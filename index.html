@@ -2,28 +2,86 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <title>Ecommerce de Mangas</title>
+  <title>Tienda de Mangas</title>
   <link rel="stylesheet" href="css/style.css">
-
-  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-
-
-  <script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
-  <script defer src="js/main.js"></script>
 </head>
 <body>
 
-  <header>
-    <h1>Tienda de Mangas</h1>
-    <button id="verCarrito">Ver Carrito 🛒</button>
+<header>
+  <h1>Tienda de Mangas</h1>
+  <button id="botonCarrito">🛒 Ver Carrito</button>
+</header>
 
-  </header>
+<div id="mensaje" class="mensaje oculto"></div>
 
-  <main>
-    <section id="contenedorProductos"></section>
-  </main>
+<main>
+  <section id="contenedorProductos"></section>
+</main>
 
-  <script src="js/main.js"></script>
+<section id="seccionCarrito" class="oculto">
+  <h2>Carrito</h2>
+  <div id="contenedorCarrito"></div>
+  <p id="totalCarrito"></p>
+  <button id="botonCheckout">Finalizar Compra</button>
+</section>
+
+<section id="seccionCheckout" class="oculto">
+  <h2>Checkout</h2>
+
+  <div class="form-group">
+    <input type="text" id="nombreCliente" placeholder="Nombre completo">
+    <small class="error" id="errorNombre"></small>
+  </div>
+
+  <div class="form-group">
+    <input type="email" id="emailCliente" placeholder="Email">
+    <small class="error" id="errorEmail"></small>
+  </div>
+
+  <div class="form-group">
+    <input type="text" id="direccionCliente" placeholder="Dirección">
+    <small class="error" id="errorDireccion"></small>
+  </div>
+
+  <div class="form-group">
+    <select id="metodoPago">
+      <option value="">Seleccionar método de pago</option>
+      <option value="tarjeta">Tarjeta</option>
+      <option value="transferencia">Transferencia</option>
+      <option value="efectivo">Efectivo</option>
+    </select>
+    <small class="error" id="errorMetodo"></small>
+  </div>
+
+ 
+  <div id="datosTarjeta" class="oculto">
+    <input type="text" id="numeroTarjeta" placeholder="Número de tarjeta (16 dígitos)" maxlength="16">
+  <span class="error" id="errorTarjeta"></span>
+
+  <input type="text" id="vencimientoTarjeta" placeholder="MM/AA" maxlength="5">
+  <span class="error" id="errorVencimiento"></span>
+
+  <input type="text" id="cvvTarjeta" placeholder="CVV (3 dígitos)" maxlength="3">
+  <span class="error" id="errorCVV"></span>
+
+  </div>
+
+  <div id="datosTransferencia" class="oculto">
+    <input type="text" id="aliasTransferencia" placeholder="Alias de transferencia">
+  </div>
+
+  <button id="confirmarCompra">Confirmar Compra</button>
+</section>
+
+<section id="seccionResumen" class="oculto">
+  <h2>Resumen de Compra</h2>
+  <div id="resumenContenido"></div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="js/productos.js"></script>
+<script src="js/carrito.js"></script>
+
+
 </body>
 </html>
